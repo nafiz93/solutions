@@ -5,7 +5,7 @@ const filterEvenNumbers = (array) => {
     const result = array.filter(singleElement => singleElement % 2 === 0);
     return result;
 };
-(filterEvenNumbers([1, 2, 3, 43, 45]));
+filterEvenNumbers([1, 2, 3, 43, 45]);
 //problem----------------2
 let emptyString = "";
 const reverseString = (perams) => {
@@ -14,18 +14,18 @@ const reverseString = (perams) => {
     }
     return emptyString;
 };
-(reverseString("nafiz"));
+reverseString("nafiz");
 const checkType = (peram) => {
     const result = typeof (peram);
     return result;
 };
-(checkType('Hello'));
+checkType('Hello');
 //problem----------------4
 const getProperty = (obj, key) => {
     return obj[key];
 };
 const user = { id: 1, name: "John Doe", age: 21 };
-(getProperty(user, "name"));
+getProperty(user, "name");
 const toggleReadStatus = (obj) => {
     const readObject = {
         isRead: true
@@ -34,7 +34,7 @@ const toggleReadStatus = (obj) => {
     return mergeObject;
 };
 const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
-(toggleReadStatus(myBook));
+toggleReadStatus(myBook);
 //problem----------------6
 class Person {
     name;
@@ -60,7 +60,7 @@ class Student extends Person {
     }
 }
 const student = new Student("Alice", 20, "A");
-(student.getDetails());
+student.getDetails();
 //problem-------------- 7
 const newarray = [];
 const getIntersection = (arrayone, arraytwo) => {
@@ -73,5 +73,5 @@ const getIntersection = (arrayone, arraytwo) => {
     }
     return newarray;
 };
-(getIntersection([1, 2, 3, 4], [2, 3]));
+getIntersection([1, 2, 3, 4], [2, 3]);
 //# sourceMappingURL=solutions.js.map
