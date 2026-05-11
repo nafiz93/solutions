@@ -6,7 +6,7 @@ const filterEvenNumbers = (array: number[]) => {
   return result;
 };
 
-console.log(filterEvenNumbers([1, 2, 3, 43, 45]));
+(filterEvenNumbers([1, 2, 3, 43, 45]));
 
 
 
@@ -23,7 +23,7 @@ const reverseString = (perams: string) => {
   return emptyString;
 };
 
-console.log(reverseString("nafiz"));
+(reverseString("nafiz"));
 
 
 
@@ -42,7 +42,7 @@ const checkType = (peram: StringOrNumber) => {
   return result;
 }
 
-console.log(checkType('Hello'));
+(checkType('Hello'));
 
 
 
@@ -54,7 +54,7 @@ const getProperty = <T>(obj: T, key: keyof T) => {
 
 const user = { id: 1, name: "John Doe", age: 21 };
 
-console.log(getProperty(user, "name"));
+(getProperty(user, "name"));
 
 
 
@@ -87,7 +87,7 @@ const toggleReadStatus = (obj: Book) => {
 
 const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
 
-console.log(toggleReadStatus(myBook));
+(toggleReadStatus(myBook));
 
 
 
@@ -114,7 +114,7 @@ class Student extends Person {
 
 const student = new Student("Alice", 20, "A");
 
-console.log(student.getDetails());
+(student.getDetails());
 
 
 
@@ -135,7 +135,7 @@ const getIntersection = (arrayone: number[], arraytwo: number[]) => {
   return newarray;
 }
 
-console.log(getIntersection([1, 2, 3, 4], [2, 3]));
+(getIntersection([1, 2, 3, 4], [2, 3]));
 
 
 
